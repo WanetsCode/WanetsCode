@@ -1,11 +1,11 @@
 <h1 align="center">Sup 👋, I'm Wanets</h1>
-<h3 align="center">A frontend developer and bioengineer</h3>
+<h3 align="center">A fullstack developer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=wanetscode&label=Profile%20views&color=0e75b6&style=flat" alt="wanets" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=wanetscode" alt="wanets" /></a> </p>
 
-- 🔭 I’m currently working on [ProsteView](https://bioengineering.wanets.me/ProsteView)
+- 🔭 I’m currently working on [Repo Studio]
 
 - 🌱 I’m currently learning **AI-vision and AI in bioengineering**
 
