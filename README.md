@@ -7,17 +7,14 @@
 
 - 🔭 I’m currently working on [Repo Studio]
 
-- 🌱 I’m currently learning **AI-vision and AI in bioengineering**
-
 - 👨‍💻 All of my projects are available at [https://github.com/wanetscode](https://github.com/wanetscode)
 
-- 📝 I regularly write articles on [https://wanets.me/news](https://wanets.me/news)
+- 📝 I rarely write articles on [https://wanets.me/news](https://wanets.me/news)
 
 - 📫 How to reach me **wanets@wanets.me**
 
-- 📄 Know about my experiences [https://wanets.me/cv](https://wanets.me/cv)
 
-- ⚡ Fun fact **My domain - wanets.me was bought on New year.**
+- ⚡ Fun fact **My domain - wanets.me was bought on New Year's.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
